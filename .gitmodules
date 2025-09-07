@@ -1,0 +1,3 @@
+[submodule "Tests/ProgressiveOverloadTests/Examples"]
+	path = Tests/ProgressiveOverloadTests/Examples
+	url = https://github.com/tlsquared/progressive-overload-examples.git
