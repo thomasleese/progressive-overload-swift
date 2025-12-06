@@ -1,0 +1,11 @@
+name: Test
+
+on: [pull_request]
+
+jobs:
+  swift:
+    name: Swift
+    runs-on: macos-latest
+    steps:
+      - uses: tlsquared/github-actions/test-swift@main
+
