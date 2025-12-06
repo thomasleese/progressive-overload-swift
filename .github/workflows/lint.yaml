@@ -1,0 +1,10 @@
+name: Lint
+
+on: [pull_request]
+
+jobs:
+  swift:
+    name: Swift
+    runs-on: macos-latest
+    steps:
+      - uses: tlsquared/github-actions/lint-swift@main
