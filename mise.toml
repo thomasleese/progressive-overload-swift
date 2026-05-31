@@ -1,0 +1,14 @@
+[tools]
+swift = "6.3"
+
+[tasks.lint]
+depends = ["swift:lint"]
+
+[tasks.test]
+depends = ["swift:test"]
+
+[tasks."swift:lint"]
+run = "swift format -i --recursive ."
+
+[tasks."swift:test"]
+run = "swift test"
