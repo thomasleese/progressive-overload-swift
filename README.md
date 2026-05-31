@@ -13,7 +13,7 @@ $ brew install mise
 
 [mise]: https://mise.jdx.dev/
 
-## Running the linter and tests
+## Running the linter and tests
 
 ```shell
 $ mise run lint
