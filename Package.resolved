@@ -1,5 +1,5 @@
 {
-  "originHash" : "ba7eaecf614b5b93813f172c572edf7b97f839874b4383b5e6c55077e4a9f9b3",
+  "originHash" : "07bac7428f230e9bb36d7fe2be2c8242895cd5c915a15f0ccdba2f2d22932244",
   "pins" : [
     {
       "identity" : "swift-algorithms",
@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/apple/swift-numerics.git",
       "state" : {
-        "revision" : "bbadd4b853a33fd78c4ae977d17bb2af15eb3f2a",
-        "version" : "1.1.0"
+        "revision" : "0c0290ff6b24942dadb83a929ffaaa1481df04a2",
+        "version" : "1.1.1"
       }
     }
   ],
