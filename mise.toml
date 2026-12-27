@@ -12,4 +12,3 @@ run = "swift format -i --recursive ."
 
 [tasks."swift:test"]
 run = "swift test"
-
