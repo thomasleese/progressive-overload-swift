@@ -1,5 +1,5 @@
 [tools]
-swift = "6.3"
+swift = "6.4"
 
 [tasks.lint]
 depends = ["swift:lint"]
