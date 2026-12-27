@@ -2,13 +2,16 @@
 swift = "6.4"
 
 [tasks.lint]
-depends = ["swift:lint"]
+depends = ["swift:format", "swift:lint"]
 
 [tasks.test]
 depends = ["swift:test"]
 
-[tasks."swift:lint"]
+[tasks."swift:format"]
 run = "swift format -i --recursive ."
+
+[tasks."swift:lint"]
+run = "swift format lint -s --recursive ."
 
 [tasks."swift:test"]
 run = "swift test"
